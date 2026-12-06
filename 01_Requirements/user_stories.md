@@ -1,0 +1,6 @@
+https://miro.com/welcomeonboard/alNvdVlTNDJ5UUU3cThYQ3BUV2Fvd1hwRU5NbUZYRlhseU1TdUVqWi9mVzd6NmJScnFQbVZDUi9ZTW5CS0JQUEZVTW15RmxkZm5GTWxPMjAzVFBYZjBvdHJXQS9xbldNOHZ3SzNkWlo1bTFLZk5rclVRd1dWZWFqWksyZnpoZ1dzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=440719776426
+
+
+
+
+https://miro.com/app/board/uXjVGDSCAKs=/?share_link_id=785409346695
